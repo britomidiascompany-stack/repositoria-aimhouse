@@ -29,7 +29,7 @@ body:has(#aimlab){background:#0b0b0c}
 #aimlab img{display:block;max-width:100%;height:auto;border:0}
 #aimlab a{color:inherit;text-decoration:none}
 #aimlab ul{list-style:none}
-#aimlab .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+#aimlab .wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 40px}
 #aimlab section{position:relative;padding:88px 0}
 #aimlab .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
 #aimlab .eyebrow::before{content:"";width:26px;height:1px;background:var(--gold)}
@@ -54,21 +54,24 @@ body:has(#aimlab){background:#0b0b0c}
 #aimlab .topbar{background:#070708;border-bottom:1px solid var(--line);text-align:center;padding:11px 16px;font-size:12px;font-weight:700;letter-spacing:.2em;color:var(--gold-l);text-transform:uppercase}
 
 /* topo */
-#aimlab .hero{padding:56px 0 80px;background:radial-gradient(900px 520px at 78% 30%,rgba(214,170,82,.13),transparent 60%),radial-gradient(700px 500px at 10% 0%,rgba(214,170,82,.06),transparent 60%),var(--bg)}
-#aimlab .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;grid-template-areas:"top img" "h1 img" "rest img";column-gap:56px;align-items:start}
+#aimlab .hero{overflow:hidden;padding:30px 0 64px;background:radial-gradient(900px 520px at 78% 30%,rgba(214,170,82,.13),transparent 60%),radial-gradient(700px 500px at 10% 0%,rgba(214,170,82,.06),transparent 60%),var(--bg)}
+#aimlab .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;grid-template-rows:auto auto auto auto 1fr;grid-template-areas:"top img" "h1 img" "sub img" "cta img" "rest img";column-gap:64px;align-items:start}
 #aimlab .hero-top{grid-area:top}
 #aimlab .hero-h1{grid-area:h1}
 #aimlab .hero-rest{grid-area:rest}
-#aimlab .hero-img{grid-area:img;align-self:center}
-#aimlab .logo{width:min(300px,70%)}
-#aimlab .live{display:inline-flex;align-items:center;gap:10px;margin-top:26px;border:1px solid var(--line2);border-radius:999px;padding:8px 16px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ivory);background:rgba(255,255,255,.02)}
+#aimlab .hero-sub{grid-area:sub}
+#aimlab .hero-cta{grid-area:cta}
+#aimlab .hero-img{grid-area:img;align-self:center;width:min(100%,440px);justify-self:center;margin:10px 0 0}
+#aimlab .logo{width:min(210px,60%)}
+#aimlab .live{display:inline-flex;align-items:center;gap:10px;margin-top:16px;border:1px solid var(--line2);border-radius:999px;padding:8px 16px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ivory);background:rgba(255,255,255,.02)}
 #aimlab .live .dot{width:9px;height:9px;border-radius:50%;background:#e5322d;box-shadow:0 0 0 0 rgba(229,50,45,.6);animation:aimlab-pulse 1.8s infinite}
 @keyframes aimlab-pulse{0%{box-shadow:0 0 0 0 rgba(229,50,45,.55)}70%{box-shadow:0 0 0 10px rgba(229,50,45,0)}100%{box-shadow:0 0 0 0 rgba(229,50,45,0)}}
-#aimlab .hero h1{font-size:clamp(28px,2.9vw,40px);line-height:1.2;margin-top:22px;font-weight:600}
+#aimlab .hero h1{font-size:clamp(25px,2.25vw,33px);line-height:1.22;margin-top:18px;font-weight:600}
 #aimlab .hero h1 em{font-style:italic}
-#aimlab .hero-rest p.sub{font-size:clamp(16px,1.5vw,18.5px);color:var(--muted);margin-top:22px;max-width:600px}
-#aimlab .hero-rest p.sub b{color:var(--ivory);font-weight:600}
-#aimlab .info{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:14.5px;color:var(--ivory)}
+#aimlab .hero-sub p.sub{font-size:clamp(15.5px,1.25vw,17px);color:var(--muted);margin-top:16px;max-width:600px}
+#aimlab .hero-sub p.sub b{color:var(--ivory);font-weight:600}
+#aimlab .hero-cta .cta{margin-top:24px}
+#aimlab .info{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:24px;font-size:14.5px;color:var(--ivory)}
 #aimlab .info span{display:inline-flex;align-items:center;gap:8px}
 #aimlab .info svg{width:18px;height:18px;color:var(--gold);flex:none}
 #aimlab .lote{margin-top:26px;max-width:460px}
@@ -81,9 +84,25 @@ body:has(#aimlab){background:#0b0b0c}
 #aimlab .arch-in{border-radius:999px 999px 20px 20px;overflow:hidden;background:#222;position:relative}
 #aimlab .arch-in img{width:100%;aspect-ratio:1060/1112;object-fit:cover;object-position:center top}
 #aimlab .arch-in::after{content:"";position:absolute;inset:auto 0 0 0;height:28%;background:linear-gradient(0deg,rgba(11,11,12,.85),transparent)}
-#aimlab .arch-tag{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:2;background:rgba(11,11,12,.82);backdrop-filter:blur(6px);border:1px solid var(--line2);border-radius:14px;padding:10px 18px;text-align:center;white-space:nowrap}
-#aimlab .arch-tag b{display:block;font-family:var(--serif);font-size:19px;color:var(--ivory);font-weight:600}
-#aimlab .arch-tag span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+#aimlab .float{position:absolute;z-index:3;animation:aimlab-float 6s ease-in-out infinite}
+@keyframes aimlab-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+#aimlab .ntf{display:flex;align-items:center;gap:10px;width:max-content;max-width:250px;background:rgba(18,17,16,.84);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(214,170,82,.35);border-radius:16px;padding:10px 14px 10px 10px;box-shadow:0 18px 40px -16px rgba(0,0,0,.8)}
+#aimlab .ntf i{flex:none;width:34px;height:34px;border-radius:9px;background:var(--goldgrad);display:grid;place-items:center;color:#16120a;font-style:normal;font-size:15px;font-weight:800}
+#aimlab .ntf span{display:block;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);line-height:1.2}
+#aimlab .ntf span small{font-weight:600;color:var(--muted2);letter-spacing:0;text-transform:none;margin-left:6px}
+#aimlab .ntf b{display:block;font-size:13px;font-weight:600;color:var(--ivory);line-height:1.3;margin-top:2px}
+#aimlab .pill{background:rgba(18,17,16,.84);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(214,170,82,.35);border-radius:12px;padding:8px 14px;font-size:13px;font-weight:600;color:var(--ivory);white-space:nowrap;box-shadow:0 14px 30px -14px rgba(0,0,0,.8)}
+#aimlab .pill::before{content:"\2726";color:var(--gold);margin-right:7px;font-size:11px}
+#aimlab .prof{left:50%;bottom:18px;transform:translateX(-50%);animation:none;display:flex;align-items:center;gap:12px;width:max-content;max-width:92%;background:rgba(14,13,12,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line2);border-radius:16px;padding:10px 16px 10px 10px}
+#aimlab .prof img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);flex:none}
+#aimlab .prof b{display:flex;align-items:center;gap:6px;font-size:15px;font-weight:700;color:var(--ivory)}
+#aimlab .prof b svg{width:15px;height:15px;color:#d6aa52;flex:none}
+#aimlab .prof small{display:block;font-size:12.5px;color:var(--muted);line-height:1.35}
+#aimlab .f1{top:12%;left:-58px;animation-delay:0s}
+#aimlab .f2{top:31%;right:-62px;animation-delay:-1.5s}
+#aimlab .f3{top:56%;left:-74px;animation-delay:-3s}
+#aimlab .f4{top:4%;right:-14px;animation-delay:-4.5s}
+#aimlab .f5{top:47%;right:-40px;animation-delay:-2.2s}
 
 /* faixa rolante */
 #aimlab .marquee{background:var(--goldgrad);overflow:hidden;padding:15px 0;border-top:1px solid rgba(255,255,255,.25);border-bottom:1px solid rgba(0,0,0,.4)}
@@ -106,6 +125,14 @@ body:has(#aimlab){background:#0b0b0c}
 #aimlab .case-print img{width:100%;height:230px;object-fit:cover;object-position:top;transition:transform .4s ease}
 #aimlab .case-print:hover img{transform:scale(1.03)}
 #aimlab .case-print small{display:block;font-size:12px;color:var(--muted2);padding:9px 12px;border-top:1px solid rgba(255,255,255,.05)}
+#aimlab .cases.c4{grid-template-columns:repeat(2,1fr)}
+#aimlab .c4 .case{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:start}
+#aimlab .c4 .case-print{margin-top:0}
+#aimlab .c4 .case-print img{height:300px;object-position:left top}
+#aimlab .case-mono{flex:none;width:62px;height:62px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:22px;color:var(--gold-l);background:radial-gradient(circle at 30% 30%,#2b2317,#121112)}
+#aimlab .case-l{font-size:14px;color:var(--muted);margin-top:8px}
+#aimlab .case-x{font-size:13.5px;color:var(--muted);margin-top:16px;line-height:1.55;border-top:1px solid rgba(255,255,255,.07);padding-top:14px}
+#aimlab .case-x b{color:var(--ivory);font-weight:700}
 #aimlab .big-claim{margin-top:56px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;border-top:1px solid var(--line);padding-top:48px}
 #aimlab .big-claim p{font-size:clamp(19px,2vw,24px);line-height:1.5;color:var(--ivory)}
 #aimlab .big-claim p b{color:var(--gold-l);font-weight:700}
@@ -243,6 +270,10 @@ body:has(#aimlab){background:#0b0b0c}
 #aimlab .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 #aimlab .rv.in{opacity:1;transform:none}
 
+@media (max-width:1060px){
+  #aimlab .c4 .case{grid-template-columns:1fr}
+  #aimlab .c4 .case-print img{height:260px}
+}
 @media (max-width:1024px){
   #aimlab .why{grid-template-columns:repeat(3,1fr)}
   #aimlab .build{grid-template-columns:repeat(2,1fr)}
@@ -250,20 +281,35 @@ body:has(#aimlab){background:#0b0b0c}
 @media (max-width:880px){
   #aimlab{font-size:16px}
   #aimlab section{padding:64px 0}
-  #aimlab .hero{padding:34px 0 56px}
-  #aimlab .hero-grid{grid-template-columns:1fr;grid-template-areas:"top" "h1" "img" "rest"}
+  #aimlab .hero{padding:24px 0 52px}
+  #aimlab .hero-grid{grid-template-columns:1fr;grid-template-rows:none;grid-template-areas:"top" "h1" "cta" "img" "sub" "rest"}
   #aimlab .hero-top{text-align:center}
-  #aimlab .logo{margin:0 auto;width:min(230px,64%)}
-  #aimlab .hero h1{text-align:center;font-size:25px}
-  #aimlab .live{margin-top:20px}
-  #aimlab .hero-img{margin:26px auto 0;width:min(340px,86%)}
-  #aimlab .hero-rest{text-align:center}
-  #aimlab .hero-rest p.sub{margin-left:auto;margin-right:auto}
+  #aimlab .logo{margin:0 auto;width:min(170px,50%)}
+  #aimlab .hero h1{text-align:center;font-size:23px;margin-top:14px}
+  #aimlab .live{margin-top:12px;padding:6px 14px;font-size:11px}
+  #aimlab .hero-cta .cta{margin-top:20px}
+  #aimlab .hero-img{margin:40px auto 0;width:min(320px,84%)}
+  #aimlab .hero-sub,#aimlab .hero-rest{text-align:center}
+  #aimlab .hero-sub p.sub{margin:44px auto 0}
+  #aimlab .ntf{max-width:190px;padding:8px 10px 8px 8px;gap:8px;border-radius:13px}
+  #aimlab .ntf i{width:28px;height:28px;font-size:13px;border-radius:8px}
+  #aimlab .ntf span{font-size:9.5px}
+  #aimlab .ntf b{font-size:11.5px}
+  #aimlab .pill{font-size:11.5px;padding:6px 10px}
+  #aimlab .f1{left:-26px;top:40%}
+  #aimlab .f2{right:-26px;top:57%}
+  #aimlab .f3{display:none}
+  #aimlab .f4{right:-18px;top:-3%}
+  #aimlab .f5{display:none}
+  #aimlab .prof{bottom:-20px;padding:8px 12px 8px 8px}
+  #aimlab .prof img{width:38px;height:38px}
+  #aimlab .prof b{font-size:13.5px}
+  #aimlab .prof small{font-size:11.5px}
   #aimlab .info{justify-content:center}
   #aimlab .lote{margin-left:auto;margin-right:auto}
   #aimlab .cta{display:flex}
   #aimlab .btn{width:100%;padding:19px 22px;font-size:16px}
-  #aimlab .cases{grid-template-columns:1fr}
+  #aimlab .cases,#aimlab .cases.c4{grid-template-columns:1fr}
   #aimlab .big-claim,#aimlab .forwho,#aimlab .bonus,#aimlab .bio,#aimlab .parts{grid-template-columns:1fr}
   #aimlab .big-claim{gap:26px}
   #aimlab .forwho{gap:30px}
@@ -275,7 +321,8 @@ body:has(#aimlab){background:#0b0b0c}
   #aimlab .sticky{display:flex}
 }
 @media (max-width:560px){
-  #aimlab .wrap{padding:0 16px}
+  #aimlab .wrap{padding:0 22px}
+  #aimlab .topbar{font-size:10.5px;letter-spacing:.1em;padding:10px 12px}
   #aimlab .build{grid-template-columns:1fr}
   #aimlab .why{grid-template-columns:1fr}
   #aimlab .tr > div{padding:14px 10px;font-size:13.5px}
@@ -287,7 +334,6 @@ body:has(#aimlab){background:#0b0b0c}
   #aimlab .sheet-g{gap:8px}
   #aimlab .seal{width:86px;height:86px}
   #aimlab .seal b big{font-size:20px}
-  #aimlab .arch-tag b{font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){
   #aimlab *{animation:none!important;transition:none!important}
@@ -314,15 +360,24 @@ body:has(#aimlab){background:#0b0b0c}
           <div class="arch-in">
             <img src="img-aim-lab/hero-tamara.webp" width="1060" height="1112" alt="Tamara Damares">
           </div>
-          <div class="arch-tag"><b>Tamara Damares</b><span>Criadora do Pitch Implacável</span></div>
+          <div class="float ntf f1"><i>&#10022;</i><div><span>AIM House <small>agora</small></span><b>+ de 4.000 eventos estruturados</b></div></div>
+          <div class="float ntf f2"><i>&#10003;</i><div><span>Nova venda <small>agora</small></span><b>Mais de 50% da sala comprou</b></div></div>
+          <div class="float ntf f3"><i>R$</i><div><span>Faturamento <small>2 min</small></span><b>Múltiplos 7 dígitos com eventos pocket</b></div></div>
+          <div class="float pill f4">Sem muitos seguidores</div>
+          <div class="float pill f5">Pouco investimento</div>
+          <div class="float prof"><img src="img-aim-lab/tamara-avatar.webp" width="160" height="160" alt=""><div><b>Tamara Damares <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.5l2.6 2.1 3.3-.4.9 3.2 2.9 1.7-1.2 3.1 1.2 3.1-2.9 1.7-.9 3.2-3.3-.4L12 22.5l-2.6-2.1-3.3.4-.9-3.2-2.9-1.7L3.5 12.8 2.3 9.7l2.9-1.7.9-3.2 3.3.4z"/><path d="M8.5 12.3l2.3 2.3 4.7-4.8" fill="none" stroke="#16120a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small>Fundadora do AIM House</small></div></div>
         </div>
       </div>
-      <div class="hero-rest">
+      <div class="hero-sub">
         <p class="sub">No AIM LAB, você recebe o <b>Mapa Prático</b> e preenche cada parte junto com a Tamara: nome e promessa do evento, público, experiência, oferta e palestra. Não é aula para anotar. <b>É laboratório: você sai com o seu evento montado.</b></p>
+      </div>
+      <div class="hero-cta">
         <div class="cta">
           <a class="btn" data-checkout href="https://pay.zouti.com.br/checkout?poi=prod_offer_aj5hfo99rcldioguhhxbux">Garantir minha vaga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <small>Garanta sua vaga por apenas <b>R$ 27,00</b></small>
         </div>
+      </div>
+      <div class="hero-rest">
         <div class="info">
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>13 de Dezembro, domingo</span>
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Das 09h às 12h · 3 horas ao vivo</span>
@@ -350,28 +405,48 @@ body:has(#aimlab){background:#0b0b0c}
   <section>
     <div class="wrap">
       <div class="center rv">
-        <span class="eyebrow">Resultados de alunas</span>
+        <span class="eyebrow">Resultados de quem aplicou</span>
         <h2>Você está diante de um método de eventos presenciais multimilionário, <span class="g">o mais poderoso do mercado.</span></h2>
         <p class="lead">Domine o passo a passo para construção do seu evento presencial Pocket no modelo americano, sem precisar ser uma autoridade ou ter muitos seguidores e faça resultados assim como essas pessoas fizeram.</p>
       </div>
-      <div class="cases">
+      <div class="cases c4">
         <article class="case rv">
-          <div class="case-h"><img src="img-aim-lab/cases/foto-tauane.avif" width="600" height="600" alt="Tauanne Cavalcante" loading="lazy"><div><b>Tauanne Cavalcante</b><span>Evento com 20 pessoas</span></div></div>
-          <div class="case-n g">R$ 60.000,00</div>
-          <div class="case-tags"><span>Primeiro evento feito</span><span>20 pessoas</span></div>
-          <a class="case-print" href="img-aim-lab/cases/Resultado-Tauanne-Cavalcante.png" target="_blank" rel="noopener"><img src="img-aim-lab/cases/Resultado-Tauanne-Cavalcante.png" width="361" height="466" alt="Print do resultado da Tauanne Cavalcante" loading="lazy"><small>Print enviado pela aluna · toque para ampliar</small></a>
+          <div class="case-info">
+            <div class="case-h"><span class="case-mono" aria-hidden="true">JF</span><div><b>Joice Ferreira</b><span>Evento pocket e jantar estratégico</span></div></div>
+            <div class="case-n g">R$ 700 mil</div>
+            <p class="case-l">em um evento pocket</p>
+            <div class="case-tags"><span>42 lugares vendidos para 80 pessoas</span><span>Mais de 50% de conversão</span></div>
+            <p class="case-x">Uma imersão a bordo de um cruzeiro Disney nas Bahamas. E mais <b>R$ 300 mil</b> em vendas num jantar estratégico, com R$ 5.000 de investimento no evento.</p>
+          </div>
+          <a class="case-print" href="img-aim-lab/depo/joice-print.webp" target="_blank" rel="noopener"><img src="img-aim-lab/depo/joice-print.webp" width="644" height="850" alt="Print do depoimento da Joice Ferreira" loading="lazy"><small>Print do resultado · toque para ampliar</small></a>
         </article>
         <article class="case rv">
-          <div class="case-h"><img src="img-aim-lab/cases/foto-carol.avif" width="600" height="600" alt="Carol Almeida" loading="lazy"><div><b>Carol Almeida</b><span>Primeiro evento 39 pessoas</span></div></div>
-          <div class="case-n g">R$ 50.000,00</div>
-          <div class="case-tags"><span>Primeiro evento jantar</span><span>39 pessoas</span></div>
-          <a class="case-print" href="img-aim-lab/cases/Resultado-Carol-Almeida.png" target="_blank" rel="noopener"><img src="img-aim-lab/cases/Resultado-Carol-Almeida.png" width="385" height="453" alt="Print do resultado da Carol Almeida" loading="lazy"><small>Print enviado pela aluna · toque para ampliar</small></a>
+          <div class="case-info">
+            <div class="case-h"><img src="img-aim-lab/cases/foto-tauane.avif" width="600" height="600" alt="Tauanne Cavalcante" loading="lazy"><div><b>Tauanne Cavalcante</b><span>Três eventos com o método</span></div></div>
+            <div class="case-n g">R$ 60 mil</div>
+            <p class="case-l">no 1º jantar, com 20 pessoas</p>
+            <div class="case-tags"><span>R$ 4.600 investidos</span><span>20 pessoas</span></div>
+            <p class="case-x">Também faturou <b>R$ 50 mil</b> no TP Experience, com os R$ 40 mil do evento vindos de patrocínio, e <b>R$ 15 mil</b> no 2º jantar.</p>
+          </div>
+          <a class="case-print" href="img-aim-lab/depo/tauanne-print.webp" target="_blank" rel="noopener"><img src="img-aim-lab/depo/tauanne-print.webp" width="582" height="730" alt="Print do resultado da Tauanne Cavalcante" loading="lazy"><small>Print do resultado · toque para ampliar</small></a>
         </article>
         <article class="case rv">
-          <div class="case-h"><img src="img-aim-lab/cases/lilian.webp" width="600" height="600" alt="Lilian Tostas" loading="lazy"><div><b>Lilian Tostas</b><span>15 pessoas</span></div></div>
-          <div class="case-n g">R$ 24.000</div>
-          <div class="case-tags"><span>R$ 7.200 investidos</span><span>15 pessoas</span></div>
-          <a class="case-print" href="img-aim-lab/cases/resultado-lilian.webp" target="_blank" rel="noopener"><img src="img-aim-lab/cases/resultado-lilian.webp" width="1280" height="1156" alt="Print do resultado da Lilian Tostas" loading="lazy"><small>Print enviado pela aluna · toque para ampliar</small></a>
+          <div class="case-info">
+            <div class="case-h"><span class="case-mono" aria-hidden="true">T</span><div><b>Thaís</b><span>Imersão presencial de 1 dia</span></div></div>
+            <div class="case-n g">R$ 36 mil</div>
+            <p class="case-l">em uma imersão presencial de 1 dia</p>
+            <div class="case-tags"><span>R$ 6.500 investidos</span><span>30 pessoas na audiência</span></div>
+          </div>
+          <a class="case-print" href="img-aim-lab/depo/thais-print.webp" target="_blank" rel="noopener"><img src="img-aim-lab/depo/thais-print.webp" width="900" height="891" alt="Print do resultado da Thaís" loading="lazy"><small>Print do resultado · toque para ampliar</small></a>
+        </article>
+        <article class="case rv">
+          <div class="case-info">
+            <div class="case-h"><span class="case-mono" aria-hidden="true">R</span><div><b>Robson</b><span>Palestras gratuitas</span></div></div>
+            <div class="case-n g">R$ 21,2 mil</div>
+            <p class="case-l">com palestras gratuitas</p>
+            <div class="case-tags"><span>R$ 6,2 mil investidos</span><span>Oferta de R$ 7 mil</span></div>
+          </div>
+          <a class="case-print" href="img-aim-lab/depo/robson-print.webp" target="_blank" rel="noopener"><img src="img-aim-lab/depo/robson-print.webp" width="900" height="756" alt="Print do resultado do Robson" loading="lazy"><small>Print do resultado · toque para ampliar</small></a>
         </article>
       </div>
       <div class="big-claim rv">
@@ -582,10 +657,10 @@ body:has(#aimlab){background:#0b0b0c}
         <span class="eyebrow">Quem conduz</span>
         <h2>Quem é a <span class="g">Tamara Damares</span></h2>
         <ul class="bio-list">
-          <li>Fundadora do Instituto Gestão Implacável</li>
+          <li>Fundadora do AIM House</li>
           <li><span><b>Mais de 4.000 eventos</b> estruturados com a mentoria dela</span></li>
-          <li>Criadora do método Pitch Implacável</li>
-          <li>Já ajudou alunas a faturarem múltiplos 6 dígitos com eventos pequenos e lucrativos</li>
+          <li><span>Já faturou <b>múltiplos 7 dígitos</b> com eventos pocket lucrativos</span></li>
+          <li>Uma metodologia que funciona sem precisar de muitos seguidores</li>
         </ul>
       </div>
     </div>

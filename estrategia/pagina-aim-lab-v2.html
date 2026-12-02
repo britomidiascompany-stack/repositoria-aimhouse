@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIM LAB | Tamara Damares</title>
+<meta name="description" content="Workshop AIM LAB: em 3 horas ao vivo com a Tamara Damares, construa na prática o seu evento presencial pocket. Domingo, 13/12, das 09h às 12h.">
+</head>
+<body style="margin:0;background:#09090a">
+
+<!-- AIMLAB:INICIO (tudo daqui até AIMLAB:FIM vai no widget HTML do Elementor) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Archivo+Narrow:wght@600;700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+body:has(#aimlab){background:#09090a}
+#aimlab{
+  --bg:#09090a; --bg2:#0f0e0d; --card:#141312; --card2:#1a1816;
+  --line:rgba(214,170,82,.18); --line2:rgba(214,170,82,.42);
+  --gold:#d6aa52; --gold-l:#f1d48d;
+  --goldgrad:linear-gradient(135deg,#f7df9e 0%,#d6aa52 50%,#a9792b 100%);
+  --ivory:#f3ece0; --muted:#aaa397; --muted2:#7f796f;
+  --sans:'Archivo',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --narrow:'Archivo Narrow','Archivo',sans-serif;
+  --serif:'Playfair Display',Georgia,serif;
+  background:var(--bg); color:var(--ivory); font-family:var(--sans); font-size:17px; line-height:1.6;
+  -webkit-font-smoothing:antialiased; overflow-x:clip; width:100%;
+}
+#aimlab *, #aimlab *::before, #aimlab *::after{box-sizing:border-box;margin:0;padding:0}
+#aimlab img{display:block;max-width:100%;height:auto;border:0}
+#aimlab a{color:inherit;text-decoration:none}
+#aimlab ul,#aimlab ol{list-style:none}
+#aimlab .wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 24px}
+#aimlab section{position:relative;padding:104px 0}
+#aimlab em{font-family:var(--serif);font-style:italic;font-weight:500;color:var(--gold-l);letter-spacing:0}
+#aimlab h1,#aimlab h2{font-family:var(--sans);font-weight:500;letter-spacing:-.025em;line-height:1.1;color:var(--ivory)}
+#aimlab h2{font-size:clamp(32px,4.4vw,56px)}
+#aimlab .kicker{display:block;font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+#aimlab .lead{font-size:clamp(16px,1.5vw,19px);color:var(--muted);max-width:640px;margin-top:20px}
+#aimlab .center{text-align:center}
+#aimlab .center .lead{margin-left:auto;margin-right:auto}
+
+/* brilho dourado de fundo */
+#aimlab .glow{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+#aimlab .glow::before{content:"";position:absolute;width:900px;height:900px;left:50%;top:-420px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(214,170,82,.16),transparent 70%)}
+#aimlab .glow::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 120px,rgba(214,170,82,.025) 120px 121px)}
+#aimlab section > .wrap{position:relative;z-index:1}
+
+/* botão em formato de ingresso */
+#aimlab .tk{display:inline-flex;filter:drop-shadow(0 12px 26px rgba(214,170,82,.38));transition:transform .2s ease,filter .2s ease}
+#aimlab .tk:hover{transform:translateY(-2px);filter:drop-shadow(0 16px 32px rgba(214,170,82,.55))}
+#aimlab .tk:focus-visible{outline:2px solid var(--gold-l);outline-offset:6px;border-radius:12px}
+#aimlab .tk-in{display:inline-flex;align-items:stretch;background:var(--goldgrad);color:#17120a;border-radius:12px;font-weight:700;font-size:15.5px;letter-spacing:.09em;text-transform:uppercase;
+  -webkit-mask:radial-gradient(circle at 0 50%,transparent 8px,#000 8.5px) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,transparent 8px,#000 8.5px) right/51% 100% no-repeat;
+          mask:radial-gradient(circle at 0 50%,transparent 8px,#000 8.5px) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,transparent 8px,#000 8.5px) right/51% 100% no-repeat}
+#aimlab .tk-t{padding:20px 26px 20px 30px;display:flex;align-items:center;gap:10px;white-space:nowrap}
+#aimlab .tk-t small{font-size:inherit;opacity:.62}
+#aimlab .tk-a{display:flex;align-items:center;padding:0 24px 0 20px;border-left:1.5px dashed rgba(23,18,10,.38)}
+#aimlab .tk-a svg{width:18px;height:18px}
+#aimlab .cta{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:36px}
+#aimlab .center .cta{align-items:center}
+#aimlab .cta > small{font-size:13.5px;color:var(--muted)}
+#aimlab .cta > small b{color:var(--gold-l)}
+
+/* cabeçalho fixo */
+#aimlab .head{position:fixed;top:0;left:0;right:0;z-index:9999;background:rgba(9,9,10,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+#aimlab .head .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:70px}
+#aimlab .head img{height:34px;width:auto}
+#aimlab .head-mid{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+#aimlab .dot{width:8px;height:8px;border-radius:50%;background:#e5322d;animation:aimlab-pulse 1.8s infinite;flex:none}
+@keyframes aimlab-pulse{0%{box-shadow:0 0 0 0 rgba(229,50,45,.55)}70%{box-shadow:0 0 0 9px rgba(229,50,45,0)}100%{box-shadow:0 0 0 0 rgba(229,50,45,0)}}
+#aimlab .head .tk-in{font-size:12.5px;border-radius:9px}
+#aimlab .head .tk-t{padding:12px 16px 12px 20px}
+#aimlab .head .tk-a{padding:0 16px 0 12px}
+#aimlab .head .tk-a svg{width:15px;height:15px}
+
+/* topo */
+#aimlab .hero{position:relative;min-height:min(900px,100vh);display:flex;flex-direction:column;justify-content:flex-end;padding:120px 0 0;background:radial-gradient(700px 600px at 72% 40%,rgba(214,170,82,.14),transparent 65%),var(--bg);overflow:hidden}
+#aimlab .hero-media{position:absolute;top:0;right:0;bottom:0;width:54%;z-index:0}
+#aimlab .hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 18%;
+  -webkit-mask-image:linear-gradient(to left,#000 50%,transparent 100%),linear-gradient(to top,transparent 0%,#000 32%);-webkit-mask-composite:source-in;
+          mask-image:linear-gradient(to left,#000 50%,transparent 100%),linear-gradient(to top,transparent 0%,#000 32%);mask-composite:intersect}
+#aimlab .hero-copy{position:relative;z-index:1;max-width:660px;padding-bottom:56px}
+#aimlab .chip{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line2);border-radius:999px;padding:8px 16px;font-size:11.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-l);background:rgba(214,170,82,.06)}
+#aimlab .hero h1{font-size:clamp(30px,3.4vw,46px);margin-top:24px}
+#aimlab .hero h1 b{font-weight:600;background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent}
+#aimlab .hero .sub{font-size:clamp(16px,1.4vw,18px);color:var(--muted);margin-top:22px;max-width:580px}
+#aimlab .quote{margin-top:22px;padding-left:18px;border-left:2px solid var(--gold);font-family:var(--serif);font-style:italic;font-size:clamp(18px,1.7vw,21px);color:var(--ivory);line-height:1.45;max-width:560px}
+#aimlab .proof{display:flex;align-items:center;gap:14px;margin-top:28px}
+#aimlab .avs{display:flex}
+#aimlab .avs img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid var(--bg);margin-left:-10px}
+#aimlab .avs img:first-child{margin-left:0}
+#aimlab .proof p{font-size:14px;color:var(--muted);line-height:1.4}
+#aimlab .proof p b{color:var(--ivory);display:block;font-size:15px}
+#aimlab .hero-bar{position:relative;z-index:1;border-top:1px solid var(--line);background:rgba(9,9,10,.66);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+#aimlab .hero-bar .wrap{display:grid;grid-template-columns:repeat(3,1fr) auto;align-items:stretch}
+#aimlab .hb{padding:22px 24px 22px 0;border-right:1px solid var(--line);margin-right:24px}
+#aimlab .hb span{display:block;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+#aimlab .hb b{display:block;font-weight:500;font-size:16px;margin-top:6px}
+#aimlab .hb small{display:block;font-size:13px;color:var(--muted)}
+#aimlab .hb-cta{display:flex;flex-direction:column;justify-content:center;gap:8px;padding:16px 0}
+#aimlab .hb-cta small{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+#aimlab .hb-cta small i{display:inline-block;width:70px;height:5px;border-radius:9px;background:#26231f;overflow:hidden;position:relative}
+#aimlab .hb-cta small i::after{content:"";position:absolute;inset:0;width:92%;background:var(--goldgrad);border-radius:9px}
+
+/* faixa rolante */
+#aimlab .marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:20px 0}
+#aimlab .marquee-track{display:flex;width:max-content;animation:aimlab-scroll 44s linear infinite}
+#aimlab .marquee-track span{display:inline-flex;align-items:center;gap:30px;padding-right:30px;font-family:var(--narrow);font-weight:600;font-size:20px;letter-spacing:.06em;text-transform:uppercase;color:var(--ivory);white-space:nowrap}
+#aimlab .marquee-track span:nth-child(even){font-family:var(--serif);font-style:italic;font-weight:500;text-transform:none;letter-spacing:0;color:var(--gold-l);font-size:22px}
+#aimlab .marquee-track span::after{content:"\2726";font-family:var(--sans);font-style:normal;color:var(--gold);font-size:13px}
+@keyframes aimlab-scroll{to{transform:translateX(-50%)}}
+
+/* cases */
+#aimlab .cases{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:56px}
+#aimlab .case{border:1px solid var(--line);border-radius:22px;background:linear-gradient(180deg,var(--card2),var(--card));overflow:hidden;display:flex;flex-direction:column}
+#aimlab .case-top{padding:26px 26px 0}
+#aimlab .case-h{display:flex;align-items:center;gap:12px}
+#aimlab .case-h img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:1.5px solid var(--gold)}
+#aimlab .case-h b{display:block;font-weight:600;font-size:16px}
+#aimlab .case-h span{font-size:13px;color:var(--muted)}
+#aimlab .case-n{font-family:var(--narrow);font-weight:700;font-size:54px;line-height:1;margin-top:22px;letter-spacing:-.01em;background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent}
+#aimlab .case-l{font-size:14px;color:var(--muted);margin-top:8px}
+#aimlab .case-p{margin:22px 14px 14px;border-radius:14px;overflow:hidden;position:relative;display:block}
+#aimlab .case-p img{width:100%;height:280px;object-fit:cover;object-position:left top}
+#aimlab .case-mono{flex:none;width:48px;height:48px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;font-family:var(--narrow);font-weight:700;font-size:18px;color:var(--gold-l);background:radial-gradient(circle at 30% 30%,#2b2317,#121112)}
+#aimlab .case-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+#aimlab .case-tags span{font-size:12.5px;font-weight:600;color:var(--gold-l);border:1px solid var(--line2);border-radius:99px;padding:5px 12px}
+#aimlab .case-x{font-size:14px;color:var(--muted);margin-top:16px;line-height:1.55;border-top:1px solid rgba(255,255,255,.07);padding-top:14px}
+#aimlab .case-x b{color:var(--ivory);font-weight:600}
+#aimlab .case-p::after{content:"Ver print";position:absolute;right:10px;bottom:10px;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:rgba(9,9,10,.82);color:var(--gold-l);border:1px solid var(--line2);padding:5px 10px;border-radius:99px}
+#aimlab .claim{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:end;margin-top:72px;padding-top:56px;border-top:1px solid var(--line)}
+#aimlab .claim p{font-size:clamp(20px,2.2vw,28px);line-height:1.4;letter-spacing:-.01em}
+#aimlab .claim p b{font-weight:600;color:var(--gold-l)}
+#aimlab .claim ul li{font-family:var(--narrow);font-weight:600;font-size:clamp(20px,2vw,26px);text-transform:uppercase;letter-spacing:.02em;color:var(--muted2);padding:8px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+#aimlab .claim ul li:last-child{color:var(--ivory);border-bottom:0}
+#aimlab .claim ul li:last-child em{text-transform:none;font-size:1.06em}
+
+/* por que converte: lista numerada */
+#aimlab .alt{background:var(--bg2)}
+#aimlab .why{display:grid;grid-template-columns:repeat(5,1fr);margin-top:56px;border-top:1px solid var(--line)}
+#aimlab .why > div{padding:30px 24px 10px 0;border-right:1px solid var(--line);margin-right:24px}
+#aimlab .why > div:last-child{border-right:0;margin-right:0}
+#aimlab .why i{font-style:normal;font-family:var(--narrow);font-weight:700;font-size:15px;color:var(--gold)}
+#aimlab .why b{display:block;font-weight:600;font-size:19px;margin-top:14px;line-height:1.25;letter-spacing:-.01em}
+#aimlab .why p{font-size:14.5px;color:var(--muted);margin-top:8px;line-height:1.5}
+
+/* para quem */
+#aimlab .forwho{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px;align-items:start}
+#aimlab .forwho-l{position:sticky;top:110px}
+#aimlab .who li{display:grid;grid-template-columns:52px 1fr;align-items:center;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:18px}
+#aimlab .who li:first-child{border-top:1px solid rgba(255,255,255,.07)}
+#aimlab .who li span{font-family:var(--narrow);font-weight:700;color:var(--gold);font-size:15px}
+
+/* tabela */
+#aimlab .vs{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:56px;max-width:960px;margin-left:auto;margin-right:auto}
+#aimlab .vs-c{border-radius:22px;padding:30px 30px 18px;border:1px solid rgba(255,255,255,.08);background:var(--card)}
+#aimlab .vs-c.win{border-color:var(--line2);background:radial-gradient(420px 220px at 50% 0%,rgba(214,170,82,.14),transparent 70%),var(--card2)}
+#aimlab .vs-c h3{font-family:var(--narrow);font-weight:700;font-size:26px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted)}
+#aimlab .vs-c.win h3{color:var(--gold-l)}
+#aimlab .vs-c li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid rgba(255,255,255,.06);font-size:15.5px}
+#aimlab .vs-c li:first-child{margin-top:18px}
+#aimlab .vs-c li span{color:var(--muted2)}
+#aimlab .vs-c li b{font-weight:500;color:var(--muted);text-align:right}
+#aimlab .vs-c.win li b{color:var(--ivory);font-weight:600}
+
+/* o que você vai construir */
+#aimlab .build{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+#aimlab .build > div{border:1px solid var(--line);border-radius:20px;padding:28px 22px;text-align:center;background:linear-gradient(180deg,rgba(214,170,82,.05),transparent 60%),var(--card)}
+#aimlab .build i{font-style:normal;font-family:var(--narrow);font-weight:700;font-size:30px;color:var(--gold);display:block;line-height:1}
+#aimlab .build b{display:block;font-size:12.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-l);margin-top:14px}
+#aimlab .build p{font-size:15px;color:var(--muted);margin-top:10px;line-height:1.5}
+#aimlab .build .hl{background:var(--goldgrad);border:0}
+#aimlab .build .hl i,#aimlab .build .hl b,#aimlab .build .hl p{color:#17120a}
+
+/* cronograma */
+#aimlab .parts{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:56px}
+#aimlab .part{display:grid;grid-template-columns:.8fr 1.2fr;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--card);min-height:440px}
+#aimlab .part-m{position:relative;overflow:hidden;background:#2a2116}
+#aimlab .part-m img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1) brightness(.8);mix-blend-mode:luminosity;opacity:.9}
+#aimlab .part-m::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(214,170,82,.55),rgba(80,55,20,.25) 55%,rgba(9,9,10,.9));mix-blend-mode:multiply}
+#aimlab .part-m strong{position:absolute;left:22px;top:20px;z-index:1;font-family:var(--narrow);font-weight:700;font-size:44px;line-height:.95;text-transform:uppercase;color:var(--ivory);letter-spacing:.01em}
+#aimlab .part-c{padding:30px 28px}
+#aimlab .part-c h3{font-family:var(--sans);font-weight:500;font-size:26px;letter-spacing:-.015em;line-height:1.2}
+#aimlab .part-c ol{margin-top:20px;counter-reset:t}
+#aimlab .part-c li{display:grid;grid-template-columns:40px 1fr;padding:15px 0;border-top:1px solid rgba(255,255,255,.07);font-size:16px;counter-increment:t}
+#aimlab .part-c li::before{content:counter(t,decimal-leading-zero);font-family:var(--narrow);font-weight:700;color:var(--gold)}
+#aimlab .zoom{margin-top:20px;border-radius:24px;overflow:hidden;border:1px solid var(--line)}
+#aimlab .zoom img{width:100%;aspect-ratio:2000/668;object-fit:cover}
+
+/* bônus */
+#aimlab .bonus{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+#aimlab .sheet-wrap{position:relative;padding:22px}
+#aimlab .sheet{background:#f4eee1;color:#1b1813;border-radius:16px;padding:26px 24px 22px;transform:rotate(-2deg);box-shadow:0 40px 90px -30px rgba(0,0,0,.85),0 0 0 1px rgba(214,170,82,.4);position:relative}
+#aimlab .sheet::before{content:"";position:absolute;inset:8px;border:1px solid rgba(167,122,44,.35);border-radius:11px;pointer-events:none}
+#aimlab .sheet-h{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;border-bottom:2px solid #1b1813;padding-bottom:12px}
+#aimlab .sheet-h b{font-family:var(--narrow);font-size:28px;font-weight:700;line-height:1;text-transform:uppercase}
+#aimlab .sheet-h span{font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#8a6420}
+#aimlab .sheet-g{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+#aimlab .sheet-g div{border:1px solid rgba(27,24,19,.18);border-radius:9px;padding:9px 11px 12px;background:rgba(255,255,255,.5)}
+#aimlab .sheet-g div.w{grid-column:1/-1;background:#1b1813;color:#f4eee1;border-color:#1b1813}
+#aimlab .sheet-g em{display:block;font-family:var(--sans);font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:inherit}
+#aimlab .sheet-g em::before{content:attr(data-n) "  ";color:#a77a2c}
+#aimlab .sheet-g i{display:block;height:7px;margin-top:9px;border-bottom:1px dashed rgba(27,24,19,.35)}
+#aimlab .sheet-g div.w i{border-color:rgba(244,238,225,.35)}
+#aimlab .sheet-g i.s{width:62%}
+#aimlab .seal{position:absolute;right:-4px;bottom:-10px;width:104px;height:104px;border-radius:50%;background:var(--goldgrad);color:#17120a;display:grid;place-items:center;text-align:center;transform:rotate(10deg);box-shadow:0 14px 30px -10px rgba(214,170,82,.6);z-index:2;font-size:11px;font-weight:700;letter-spacing:.14em;line-height:1.3;text-transform:uppercase}
+#aimlab .seal big{display:block;font-family:var(--narrow);font-size:26px;letter-spacing:.02em}
+#aimlab .ticks{margin-top:30px;display:grid;gap:4px}
+#aimlab .ticks li{display:grid;grid-template-columns:34px 1fr;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:16.5px}
+#aimlab .ticks li::before{content:"\2726";color:var(--gold);font-size:14px;margin-top:3px}
+
+/* preço em formato de ingresso */
+#aimlab .ticket-wrap{max-width:560px;margin:56px auto 0}
+#aimlab .tw-top{display:flex;justify-content:space-between;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+#aimlab .tw-top b{color:var(--gold-l)}
+#aimlab .tw-bar{height:4px;border-radius:9px;background:#26231f;margin:10px 0 18px;overflow:hidden}
+#aimlab .tw-bar i{display:block;height:100%;width:92%;background:var(--goldgrad);border-radius:9px}
+#aimlab .ticket{border-radius:24px;border:1px solid var(--line2);background:radial-gradient(460px 260px at 50% 0%,rgba(214,170,82,.16),transparent 70%),var(--card2);position:relative}
+#aimlab .t-a{padding:34px 32px 30px;text-align:center}
+#aimlab .t-a .tag{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+#aimlab .t-a .tag b{color:var(--gold-l)}
+#aimlab .t-a h3{font-family:var(--narrow);font-weight:700;font-size:40px;text-transform:uppercase;letter-spacing:.02em;margin-top:18px;line-height:1}
+#aimlab .t-a > p{font-size:15.5px;color:var(--muted);margin-top:14px}
+#aimlab .from{margin-top:22px;font-size:16px;color:var(--muted)}
+#aimlab .from s{text-decoration-color:#e5322d;text-decoration-thickness:2px}
+#aimlab .inst{font-family:var(--narrow);font-weight:700;font-size:clamp(60px,9vw,84px);line-height:1;margin-top:6px;background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent}
+#aimlab .inst small{font-size:.38em;vertical-align:.7em;margin-right:6px}
+#aimlab .cash{font-size:17px;margin-top:6px}
+#aimlab .cash b{color:var(--gold-l)}
+#aimlab .t-a .cta{align-items:stretch;margin-top:26px}
+#aimlab .t-a .tk{width:100%}
+#aimlab .t-a .tk-in{width:100%}
+#aimlab .t-a .tk-t{flex:1;justify-content:center}
+#aimlab .perf{position:relative;height:0;border-top:2px dashed rgba(214,170,82,.35);margin:0 26px}
+#aimlab .perf::before,#aimlab .perf::after{content:"";position:absolute;top:-15px;width:28px;height:28px;border-radius:50%;background:var(--bg2);border:1px solid var(--line2)}
+#aimlab .perf::before{left:-41px;clip-path:inset(0 0 0 50%)}
+#aimlab .perf::after{right:-41px;clip-path:inset(0 50% 0 0)}
+#aimlab .t-b{padding:26px 32px 30px}
+#aimlab .t-b li{display:grid;grid-template-columns:28px 1fr;padding:9px 0;font-size:15.5px}
+#aimlab .t-b li::before{content:"\2726";color:var(--gold);font-size:13px;margin-top:3px}
+#aimlab .guar{display:flex;gap:16px;align-items:center;margin-top:22px;padding-top:22px;border-top:1px solid rgba(255,255,255,.07)}
+#aimlab .guar-s{flex:none;width:68px;height:68px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;text-align:center;color:var(--gold-l);font-size:9px;font-weight:700;letter-spacing:.12em;line-height:1.2;text-transform:uppercase}
+#aimlab .guar-s big{display:block;font-family:var(--narrow);font-size:26px;letter-spacing:0}
+#aimlab .guar p{font-size:14.5px;color:var(--muted)}
+#aimlab .guar p b{display:block;color:var(--ivory);font-size:15.5px;font-weight:600}
+
+/* bio */
+#aimlab .bio{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+#aimlab .bio-m{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--line2)}
+#aimlab .bio-m img{width:100%;aspect-ratio:640/551;object-fit:cover}
+#aimlab .bio-m::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(0deg,rgba(9,9,10,.9),transparent)}
+#aimlab .bio-m figcaption{position:absolute;left:24px;bottom:22px;z-index:1;font-family:var(--narrow);font-weight:700;font-size:28px;text-transform:uppercase;letter-spacing:.02em;line-height:1}
+#aimlab .bio-m figcaption small{display:block;font-family:var(--sans);font-weight:500;font-size:12px;letter-spacing:.2em;color:var(--gold-l);margin-top:6px}
+#aimlab .bio-l{margin-top:30px}
+#aimlab .bio-l li{display:grid;grid-template-columns:44px 1fr;padding:16px 0;border-top:1px solid rgba(255,255,255,.07);font-size:17px}
+#aimlab .bio-l li span{font-family:var(--narrow);font-weight:700;color:var(--gold)}
+#aimlab .bio-l li b{color:var(--gold-l);font-weight:600}
+
+/* perguntas */
+#aimlab .faq{max-width:840px;margin:48px auto 0;border-top:1px solid var(--line)}
+#aimlab details{border-bottom:1px solid var(--line)}
+#aimlab summary{cursor:pointer;list-style:none;padding:24px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;font-weight:500;font-size:19px;letter-spacing:-.01em}
+#aimlab summary::-webkit-details-marker{display:none}
+#aimlab summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;color:var(--gold);font-size:20px;transition:transform .25s ease}
+#aimlab details[open] summary::after{transform:rotate(45deg)}
+#aimlab details p{padding:0 48px 24px 0;color:var(--muted);font-size:16px}
+
+/* final */
+#aimlab .final{text-align:center;overflow:hidden}
+#aimlab .final .wrap > img{margin:0 auto;width:min(280px,66%)}
+#aimlab .final h2{margin-top:34px}
+#aimlab .foot{text-align:center;font-size:13px;color:var(--muted2);padding:28px 20px 32px;border-top:1px solid rgba(255,255,255,.06)}
+
+/* revelar ao rolar */
+#aimlab .rv{opacity:0;filter:blur(8px);transform:translateY(18px);transition:opacity .8s ease,filter .8s ease,transform .8s ease}
+#aimlab .rv.in{opacity:1;filter:none;transform:none}
+
+@media (max-width:1060px){
+  #aimlab .why{grid-template-columns:repeat(3,1fr);row-gap:10px}
+  #aimlab .why > div:nth-child(3){border-right:0;margin-right:0}
+  #aimlab .build{grid-template-columns:repeat(2,1fr)}
+  #aimlab .part{grid-template-columns:1fr;min-height:0}
+  #aimlab .part-m{height:180px}
+}
+@media (max-width:880px){
+  #aimlab{font-size:16px}
+  #aimlab .wrap{padding:0 18px}
+  #aimlab section{padding:72px 0}
+  #aimlab .head .wrap{height:62px}
+  #aimlab .head img{height:28px}
+  #aimlab .head-mid{display:none}
+  #aimlab .hero{min-height:0;padding-top:62px}
+  #aimlab .hero-media{position:relative;width:100%;height:min(62vh,520px)}
+  #aimlab .hero-media img{object-position:center 12%;-webkit-mask-image:linear-gradient(to top,transparent 0%,#000 40%);mask-image:linear-gradient(to top,transparent 0%,#000 40%);-webkit-mask-composite:source-over;mask-composite:add}
+  #aimlab .hero-copy{margin-top:-120px;padding-bottom:40px;text-align:center}
+  #aimlab .hero h1{font-size:27px}
+  #aimlab .hero .sub,#aimlab .quote{margin-left:auto;margin-right:auto}
+  #aimlab .quote{border-left:0;padding-left:0;border-top:1px solid var(--line2);padding-top:18px}
+  #aimlab .proof{justify-content:center;text-align:left}
+  #aimlab .hero-bar .wrap{grid-template-columns:1fr 1fr}
+  #aimlab .hb{padding:18px 14px 18px 0;margin-right:14px}
+  #aimlab .hb:nth-child(2){border-right:0;margin-right:0}
+  #aimlab .hb:nth-child(3){grid-column:1/-1;border-right:0;border-top:1px solid var(--line)}
+  #aimlab .hb-cta{grid-column:1/-1;padding:4px 0 22px;align-items:stretch}
+  #aimlab .hb-cta .tk,#aimlab .hb-cta .tk-in{width:100%}
+  #aimlab .hb-cta .tk-t{flex:1;justify-content:center}
+  #aimlab .hb-cta small{justify-content:center}
+  #aimlab .cta{align-items:stretch}
+  #aimlab .cta .tk,#aimlab .cta .tk-in{width:100%}
+  #aimlab .cta .tk-t{flex:1;justify-content:center;padding:19px 14px 19px 22px}
+  #aimlab .cta > small{text-align:center}
+  #aimlab .cases{grid-template-columns:1fr}
+  #aimlab .claim,#aimlab .forwho,#aimlab .bonus,#aimlab .bio,#aimlab .parts,#aimlab .vs{grid-template-columns:1fr}
+  #aimlab .claim{gap:28px}
+  #aimlab .forwho{gap:28px}
+  #aimlab .forwho-l{position:static}
+  #aimlab .bonus{gap:44px}
+  #aimlab .bio{gap:40px}
+  #aimlab .why{grid-template-columns:1fr 1fr}
+  #aimlab .why > div{border-right:0;margin-right:0;padding:22px 16px 6px 0}
+  #aimlab .why > div:last-child{grid-column:1/-1}
+}
+@media (max-width:560px){
+  #aimlab .build{grid-template-columns:1fr}
+  #aimlab .why{grid-template-columns:1fr}
+  #aimlab .t-a{padding:28px 20px 24px}
+  #aimlab .t-b{padding:22px 20px 24px}
+  #aimlab .perf{margin:0 16px}
+  #aimlab .perf::before{left:-31px}
+  #aimlab .perf::after{right:-31px}
+  #aimlab .head .tk-t{padding:11px 12px 11px 16px;font-size:11.5px}
+  #aimlab .sheet{padding:20px 16px 16px}
+  #aimlab .seal{width:86px;height:86px}
+  #aimlab .vs-c{padding:24px 20px 12px}
+  #aimlab .part-c{padding:24px 20px}
+}
+@media (prefers-reduced-motion:reduce){
+  #aimlab *{animation:none!important;transition:none!important}
+  #aimlab .rv{opacity:1;filter:none;transform:none}
+}
+</style>
+
+<div id="aimlab">
+
+  <!-- CABEÇALHO FIXO -->
+  <div class="head">
+    <div class="wrap">
+      <img src="img-aim-lab/logo-aim-lab.webp" width="754" height="292" alt="Workshop AIM LAB">
+      <div class="head-mid"><span class="dot"></span>Ao vivo no Zoom · Domingo, 13/12 · 9h</div>
+      <a class="tk" data-checkout href="https://pay.zouti.com.br/checkout?poi=prod_offer_aj5hfo99rcldioguhhxbux"><span class="tk-in"><span class="tk-t">Garantir minha vaga</span><span class="tk-a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a>
+    </div>
+  </div>
+
+  <!-- 01 TOPO -->
+  <header class="hero">
+    <div class="hero-media"><img src="img-aim-lab/hero-tamara.webp" width="1060" height="1112" alt="Tamara Damares"></div>
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="chip">Garanta o preço especial de R$ 27,00</span>
+        <h1>Em 3 horas ao vivo com a Tamara Damares, <em>construa na prática</em> o seu evento presencial pocket, pensado para converter <b>até 50% da sala</b>, e saia com ele pronto para aplicar.</h1>
+        <p class="sub">No AIM LAB, você recebe o Mapa Prático e preenche cada parte junto com a Tamara: nome e promessa do evento, público, experiência, oferta e palestra.</p>
+        <p class="quote">Não é aula para anotar. É laboratório: você sai com o seu evento montado.</p>
+        <div class="proof">
+          <div class="avs"><img src="img-aim-lab/cases/foto-tauane.avif" width="600" height="600" alt=""><img src="img-aim-lab/cases/foto-carol.avif" width="600" height="600" alt=""><img src="img-aim-lab/cases/lilian.webp" width="600" height="600" alt=""></div>
+          <p><b>+ de 4.000 eventos</b>estruturados com a mentoria da Tamara</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-bar">
+      <div class="wrap">
+        <div class="hb"><span>Quando</span><b>13 de Dezembro</b><small>domingo</small></div>
+        <div class="hb"><span>Horário</span><b>Das 09h às 12h</b><small>3 horas ao vivo</small></div>
+        <div class="hb"><span>Formato</span><b>100% Online</b><small>ao vivo pelo Zoom</small></div>
+        <div class="hb-cta">
+          <a class="tk" data-checkout href="https://pay.zouti.com.br/checkout?poi=prod_offer_aj5hfo99rcldioguhhxbux"><span class="tk-in"><span class="tk-t">Garantir minha vaga <small>· R$ 27</small></span><span class="tk-a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a>
+          <small><span class="dot"></span>Lote 1 <i></i> 92% vendido</small>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 02 FAIXA ROLANTE -->
+  <div class="marquee" aria-label="Lucro com públicos menores. Sem precisar ser famosa. Seu evento pronto em 3 horas. Pitch implacável que converte. Bônus: Mapa Prático do seu evento.">
+    <div class="marquee-track" aria-hidden="true">
+      <span>Lucro com públicos menores</span><span>Sem precisar ser famosa</span><span>Seu evento pronto em 3 horas</span><span>Pitch implacável que converte</span><span>Bônus: Mapa Prático do seu evento</span><span>Lucro com públicos menores</span>
+      <span>Sem precisar ser famosa</span><span>Seu evento pronto em 3 horas</span><span>Pitch implacável que converte</span><span>Bônus: Mapa Prático do seu evento</span>
+      <span>Lucro com públicos menores</span><span>Sem precisar ser famosa</span><span>Seu evento pronto em 3 horas</span><span>Pitch implacável que converte</span><span>Bônus: Mapa Prático do seu evento</span><span>Lucro com públicos menores</span>
+      <span>Sem precisar ser famosa</span><span>Seu evento pronto em 3 horas</span><span>Pitch implacável que converte</span><span>Bônus: Mapa Prático do seu evento</span>
+    </div>
+  </div>
+
+  <!-- 03 MÉTODO E CASES -->
+  <section>
+    <div class="glow"></div>
+    <div class="wrap">
+      <div class="rv" style="max-width:900px">
+        <span class="kicker">Resultados de quem aplicou</span>
+        <h2>Você está diante de um método de eventos presenciais multimilionário, <em>o mais poderoso do mercado.</em></h2>
+        <p class="lead">Domine o passo a passo para construção do seu evento presencial Pocket no modelo americano, sem precisar ser uma autoridade ou ter muitos seguidores e faça resultados assim como essas pessoas fizeram.</p>
+      </div>
+      <div class="cases">
+        <article class="case rv">
+          <div class="case-top">
+            <div class="case-h"><span class="case-mono" aria-hidden="true">JF</span><div><b>Joice Ferreira</b><span>Evento pocket e jantar estratégico</span></div></div>
+            <div class="case-n">R$ 700 mil</div>
+            <p class="case-l">em um evento pocket</p>
+            <div class="case-tags"><span>42 lugares vendidos para 80 pessoas</span><span>Mais de 50% de conversão</span></div>
+            <p class="case-x">Uma imersão a bordo de um cruzeiro Disney nas Bahamas. E mais <b>R$ 300 mil</b> em vendas num jantar estratégico, com R$ 5.000 de investimento no evento.</p>
+          </div>
+          <a class="case-p" href="img-aim-lab/depo/joice-print.webp" target="_blank" rel="noopener"><img src="img-aim-lab/depo/joice-print.webp" width="644" height="850" alt="Print do depoimento da Joice Ferreira" loading="lazy"></a>
+        </article>
+        <article class="case rv">
+          <div class="case-top">
+            <div class="case-h"><img src="img-aim-lab/cases/foto-tauane.avif" width="600" height="600" alt="Tauanne Cavalcante" loading="lazy"><div><b>Tauanne Cavalcante</b><span>Três eventos com o método</span></div></div>
+            <div class="case-n">R$ 60 mil</div>
+            <p class="case-l">no 1º jantar, com 20 pessoas</p>
+            <div class="case-tags"><span>R$ 4.600 investidos</span><span>20 pessoas</span></div>
+            <p class="case-x">Também faturou <b>R$ 50 mil</b> no TP Experience, com os R$ 40 mil do evento vindos de patrocínio, e <b>R$ 15 mil</b> no 2º jantar.</p>
+          </div>
+          <a class="case-p" href="img-aim-lab/depo/tauanne-print.webp" target="_blank" rel="noopener"><img src="img-aim-lab/depo/tauanne-print.webp" width="582" height="730" alt="Print do resultado da Tauanne Cavalcante" loading="lazy"></a>
+        </article>
+        <article class="case rv">
+          <div class="case-top">
+            <div class="case-h"><span class="case-mono" aria-hidden="true">T</span><div><b>Thaís</b><span>Imersão presencial de 1 dia</span></div></div>
+            <div class="case-n">R$ 36 mil</div>
+            <p class="case-l">em uma imersão presencial de 1 dia</p>
+            <div class="case-tags"><span>R$ 6.500 investidos</span><span>30 pessoas na audiência</span></div>
+          </div>
+          <a class="case-p" href="img-aim-lab/depo/thais-print.webp" target="_blank" rel="noopener"><img src="img-aim-lab/depo/thais-print.webp" width="900" height="891" alt="Print do resultado da Thaís" loading="lazy"></a>
+        </article>
+        <article class="case rv">
+          <div class="case-top">
+            <div class="case-h"><span class="case-mono" aria-hidden="true">R</span><div><b>Robson</b><span>Palestras gratuitas</span></div></div>
+            <div class="case-n">R$ 21,2 mil</div>
+            <p class="case-l">com palestras gratuitas</p>
+            <div class="case-tags"><span>R$ 6,2 mil investidos</span><span>Oferta de R$ 7 mil</span></div>
+          </div>
+          <a class="case-p" href="img-aim-lab/depo/robson-print.webp" target="_blank" rel="noopener"><img src="img-aim-lab/depo/robson-print.webp" width="900" height="756" alt="Print do resultado do Robson" loading="lazy"></a>
+        </article>
+      </div>
+      <div class="claim rv">
+        <div>
+          <p>Descubra como transformar um evento intimista em um verdadeiro catalisador de vendas e gerar <b>faturamento de R$400.000 a R$ 2 milhões</b>, mesmo sem ter grandes públicos.</p>
+          <div class="cta">
+            <a class="tk" data-checkout href="https://pay.zouti.com.br/checkout?poi=prod_offer_aj5hfo99rcldioguhhxbux"><span class="tk-in"><span class="tk-t">Garantir minha vaga</span><span class="tk-a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a>
+            <small>Garanta sua vaga por apenas <b>R$ 27,00</b></small>
+          </div>
+        </div>
+        <ul>
+          <li>Não precisa ser famosa.</li>
+          <li>Não precisa de palco gigante.</li>
+          <li><em>Precisa de estratégia, estrutura e pitch.</em></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 POR QUE CONVERTE -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="rv">
+        <span class="kicker">O evento pocket</span>
+        <h2>Por que converte <em>tanto?</em></h2>
+      </div>
+      <div class="why">
+        <div class="rv"><i>01</i><b>Conexão profunda</b><p>Cada participante sente que o evento foi feito para ele.</p></div>
+        <div class="rv"><i>02</i><b>Atenção personalizada</b><p>Você adapta o conteúdo ao vivo.</p></div>
+        <div class="rv"><i>03</i><b>Energia emocional intensa</b><p>Calor humano e decisões rápidas.</p></div>
+        <div class="rv"><i>04</i><b>Pitch</b><p>Ao vivo e com reciprocidade.</p></div>
+        <div class="rv"><i>05</i><b>Networking estratégico</b><p>E vendas na hora.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 PARA QUEM É -->
+  <section>
+    <div class="wrap forwho">
+      <div class="forwho-l rv">
+        <span class="kicker">Para quem é</span>
+        <h2>Para quem é <em>o AIM LAB?</em></h2>
+        <div class="cta">
+          <a class="tk" data-checkout href="https://pay.zouti.com.br/checkout?poi=prod_offer_aj5hfo99rcldioguhhxbux"><span class="tk-in"><span class="tk-t">Garantir minha vaga</span><span class="tk-a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a>
+          <small>Garanta sua vaga por apenas <b>R$ 27,00</b></small>
+        </div>
+      </div>
+      <ul class="who rv">
+        <li><span>01</span>Experts que querem autoridade real</li>
+        <li><span>02</span>Empreendedoras que vendem serviços, mentorias ou produtos</li>
+        <li><span>03</span>Quem quer deixar de depender de lançamentos online</li>
+        <li><span>04</span>Quem deseja escalar com eventos estratégicos de baixo custo</li>
+        <li><span>05</span>Quem deseja aplicar pitch implacável e vender com poder</li>
+        <li><span>06</span>Quem quer sair com o primeiro evento pronto para aplicar</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 06 COMPARATIVO -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="center rv">
+        <span class="kicker">Comparativo</span>
+        <h2>Evento grande ou <em>evento pocket?</em></h2>
+      </div>
+      <div class="vs">
+        <div class="vs-c rv">
+          <h3>Evento Grande</h3>
+          <ul>
+            <li><span>Custo</span><b>Alto</b></li>
+            <li><span>Lucro</span><b>Margem apertada</b></li>
+            <li><span>Logística</span><b>Complexa</b></li>
+            <li><span>Conversão</span><b>Baixa</b></li>
+            <li><span>Personalização</span><b>Engessada</b></li>
+            <li><span>Escalabilidade</span><b>1-2 por ano</b></li>
+            <li><span>Experiência</span><b>Impessoal</b></li>
+          </ul>
+        </div>
+        <div class="vs-c win rv">
+          <h3>Evento Pocket</h3>
+          <ul>
+            <li><span>Custo</span><b>Baixo</b></li>
+            <li><span>Lucro</span><b>Alta margem</b></li>
+            <li><span>Logística</span><b>Simples e replicável</b></li>
+            <li><span>Conversão</span><b>Alta</b></li>
+            <li><span>Personalização</span><b>Máxima</b></li>
+            <li><span>Escalabilidade</span><b>Em várias cidades</b></li>
+            <li><span>Experiência</span><b>Próxima e conectada</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 O QUE VOCÊ VAI CONSTRUIR -->
+  <section>
+    <div class="glow"></div>
+    <div class="wrap">
+      <div class="center rv">
+        <span class="kicker">Mão na massa</span>
+        <h2>O que você vai construir <em>no AIM LAB?</em></h2>
+        <p class="lead">Cada parte abaixo é um espaço do Mapa Prático. Você preenche ao vivo, com a Tamara conduzindo.</p>
+      </div>
+      <div class="build">
+        <div class="rv"><i>01</i><b>Nome e Promessa</b><p>O nome do seu evento e o que ele entrega</p></div>
+        <div class="rv"><i>02</i><b>Data e Público</b><p>Quando vai ser e quem você coloca na sala</p></div>
+        <div class="rv"><i>03</i><b>Experiência</b><p>O que a pessoa vive do começo ao fim do evento</p></div>
+        <div class="rv"><i>04</i><b>Oferta e Ingresso</b><p>O que você vende na sala e quanto cobra para entrar</p></div>
+        <div class="rv"><i>05</i><b>Sua Palestra</b><p>Título, abertura, três pilares e encerramento</p></div>
+        <div class="rv"><i>06</i><b>Pitch Implacável</b><p>Estrutura, gatilhos e fechamento ao vivo</p></div>
+        <div class="rv"><i>07</i><b>Próxima Ação</b><p>Seu desafio das próximas 48 horas para tirar o evento do papel</p></div>
+        <div class="rv hl"><i>&#10022;</i><b>Seu evento pronto</b><p>No fim das 3 horas, o seu evento pocket está montado e pronto para aplicar</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 CRONOGRAMA -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="center rv">
+        <span class="kicker">Cronograma</span>
+        <h2>Como vão ser <em>as 3 horas</em></h2>
+        <p class="lead">Domingo, 13 de dezembro, das 09h às 12h, ao vivo pelo Zoom.</p>
+      </div>
+      <div class="parts">
+        <div class="part rv">
+          <div class="part-m"><img src="img-aim-lab/hero-tamara.webp" width="1060" height="1112" alt="" loading="lazy"><strong>Parte<br>1</strong></div>
+          <div class="part-c">
+            <h3>O seu evento no mapa</h3>
+            <ol>
+              <li>Nome e promessa do seu evento</li>
+              <li>Data e público da sala</li>
+              <li>A experiência do começo ao fim</li>
+              <li>Oferta e ingresso</li>
+            </ol>
+          </div>
+        </div>
+        <div class="part rv">
+          <div class="part-m"><img src="img-aim-lab/bio-tamara.webp" width="640" height="551" alt="" loading="lazy"><strong>Parte<br>2</strong></div>
+          <div class="part-c">
+            <h3>Palco e venda</h3>
+            <ol>
+              <li>Sua palestra: título e abertura</li>
+              <li>Os três pilares e o encerramento</li>
+              <li>A construção do seu Pitch Implacável</li>
+              <li>Seu desafio das próximas 48 horas</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+      <div class="zoom rv"><img src="img-aim-lab/banner-ao-vivo.webp" width="2000" height="668" alt="AIM LAB ao vivo no Zoom" loading="lazy"></div>
+      <div class="center rv">
+        <div class="cta">
+          <a class="tk" data-checkout href="https://pay.zouti.com.br/checkout?poi=prod_offer_aj5hfo99rcldioguhhxbux"><span class="tk-in"><span class="tk-t">Garantir minha vaga</span><span class="tk-a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a>
+          <small>Garanta sua vaga por apenas <b>R$ 27,00</b></small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 BÔNUS -->
+  <section>
+    <div class="glow"></div>
+    <div class="wrap bonus">
+      <div class="sheet-wrap rv" aria-hidden="true">
+        <div class="seal"><span><big>Bônus</big>Incluso</span></div>
+        <div class="sheet">
+          <div class="sheet-h"><b>Mapa Prático</b><span>AIM LAB · Meu evento</span></div>
+          <div class="sheet-g">
+            <div><em data-n="01">Nome e promessa</em><i></i><i class="s"></i></div>
+            <div><em data-n="02">Data e público</em><i></i><i class="s"></i></div>
+            <div><em data-n="03">Experiência</em><i></i><i class="s"></i></div>
+            <div><em data-n="04">Oferta e ingresso</em><i></i><i class="s"></i></div>
+            <div><em data-n="05">Minha palestra</em><i></i><i class="s"></i></div>
+            <div><em data-n="06">Pitch</em><i></i><i class="s"></i></div>
+            <div class="w"><em data-n="07">Meu desafio das próximas 48 horas</em><i></i></div>
+          </div>
+        </div>
+      </div>
+      <div class="rv">
+        <span class="kicker">Bônus exclusivo</span>
+        <h2>Bônus: <em>Mapa Prático</em></h2>
+        <ul class="ticks">
+          <li>Um mapa de uma página para você preencher ao vivo, junto com a Tamara</li>
+          <li>Cada parte do evento em um lugar só: nome e promessa, público, experiência, oferta e palestra</li>
+          <li>No fim das 3 horas, o seu evento pocket está montado e pronto para aplicar</li>
+          <li>O mapa fica com você para repetir nos próximos eventos</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 PREÇO -->
+  <section class="alt" id="preco">
+    <div class="wrap">
+      <div class="center rv">
+        <span class="kicker">Investimento</span>
+        <h2>Quanto custa <em>participar?</em></h2>
+      </div>
+      <div class="ticket-wrap rv">
+        <div class="tw-top"><span>Lote 1</span><b>92% vendido</b></div>
+        <div class="tw-bar"><i></i></div>
+        <div class="ticket">
+          <div class="t-a">
+            <div class="tag"><span>Ingresso</span><b>Garanta o preço especial de R$ 27,00</b></div>
+            <h3>Workshop AIM LAB</h3>
+            <p>Um laboratório prático e ao vivo com a Tamara, com o Mapa Prático de bônus para você sair com o evento pronto. Garanta seu ingresso no lote promocional por:</p>
+            <div class="from">De <s>R$ 997</s> e agora</div>
+            <div class="inst"><small>12x de</small>R$ 2,77</div>
+            <div class="cash">ou <b>R$ 27,00</b> à vista</div>
+            <div class="cta">
+              <a class="tk" data-checkout href="https://pay.zouti.com.br/checkout?poi=prod_offer_aj5hfo99rcldioguhhxbux"><span class="tk-in"><span class="tk-t">Garantir minha vaga</span><span class="tk-a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a>
+            </div>
+          </div>
+          <div class="perf"></div>
+          <div class="t-b">
+            <ul>
+              <li>3 horas ao vivo e na prática</li>
+              <li>13 de Dezembro, domingo, das 09h às 12h</li>
+              <li>Bônus: Mapa Prático para construir o seu evento</li>
+              <li>Roteiro do pitch implacável</li>
+              <li>Modelo de evento pocket replicável</li>
+              <li>Material de apoio digital</li>
+            </ul>
+            <div class="guar">
+              <div class="guar-s"><span><big>7</big>dias de<br>garantia</span></div>
+              <p><b>Garantia de 7 dias com devolução total.</b>Sem riscos: sua inscrição é protegida.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 BIO -->
+  <section>
+    <div class="wrap bio">
+      <figure class="bio-m rv"><img src="img-aim-lab/bio-tamara.webp" width="640" height="551" alt="Tamara Damares" loading="lazy"><figcaption>Tamara Damares<small>Fundadora do AIM House</small></figcaption></figure>
+      <div class="rv">
+        <span class="kicker">Quem conduz</span>
+        <h2>Quem é a <em>Tamara Damares</em></h2>
+        <ul class="bio-l">
+          <li><span>01</span>Fundadora do AIM House</li>
+          <li><span>02</span><span style="font-family:inherit;color:inherit;font-weight:inherit"><b>Mais de 4.000 eventos</b> estruturados com a mentoria dela</span></li>
+          <li><span>03</span><span style="font-family:inherit;color:inherit;font-weight:inherit">Já faturou <b>múltiplos 7 dígitos</b> com eventos pocket lucrativos</span></li>
+          <li><span>04</span>Uma metodologia que funciona sem precisar de muitos seguidores</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12 PERGUNTAS -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="center rv">
+        <span class="kicker">Dúvidas</span>
+        <h2>Perguntas <em>frequentes</em></h2>
+      </div>
+      <div class="faq">
+        <details class="rv"><summary>Preciso ter experiência com eventos?</summary><p>Não. Você constrói o seu evento do zero, com a Tamara conduzindo cada parte do mapa.</p></details>
+        <details class="rv"><summary>É presencial ou online?</summary><p>Essa edição é 100% On-line.</p></details>
+        <details class="rv"><summary>Vou sair com o evento pronto?</summary><p>Sim. Você preenche o Mapa Prático durante o laboratório e sai com nome, promessa, público, experiência, oferta e palestra definidos. Falta só colocar na rua.</p></details>
+        <details class="rv"><summary>Vai ficar gravado?</summary><p>O AIM LAB é ao vivo. Se quiser rever depois, você pode adicionar a gravação na hora da inscrição, direto no checkout.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13 CHAMADA FINAL -->
+  <section class="final">
+    <div class="glow"></div>
+    <div class="wrap rv">
+      <img src="img-aim-lab/logo-aim-lab.webp" width="754" height="292" alt="Workshop AIM LAB" loading="lazy">
+      <h2>Tirou suas dúvidas?<br><em>Então garanta seu ingresso agora mesmo!</em></h2>
+      <div class="cta">
+        <a class="tk" data-checkout href="https://pay.zouti.com.br/checkout?poi=prod_offer_aj5hfo99rcldioguhhxbux"><span class="tk-in"><span class="tk-t">Garantir minha vaga <small>· R$ 27</small></span><span class="tk-a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a>
+        <small>13/12, domingo · das 09h às 12h · ao vivo pelo Zoom</small>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">AIM House © Todos os direitos reservados 2026</footer>
+
+</div>
+
+<script>
+(function(){
+  var root = document.getElementById('aimlab'); if(!root) return;
+  // Leva as UTMs e parâmetros de anúncio da página para o checkout da Zouti
+  try {
+    var q = new URLSearchParams(window.location.search);
+    if ([...q.keys()].length) {
+      root.querySelectorAll('a[data-checkout]').forEach(function(a){
+        var u = new URL(a.href);
+        q.forEach(function(v,k){ if(!u.searchParams.has(k)) u.searchParams.set(k,v); });
+        a.href = u.toString();
+      });
+    }
+  } catch(e) {}
+  // Revela os blocos ao rolar
+  var rv = root.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {rootMargin:'0px 0px -8% 0px'});
+    rv.forEach(function(el){ io.observe(el); });
+  } else { rv.forEach(function(el){ el.classList.add('in'); }); }
+})();
+</script>
+<!-- AIMLAB:FIM -->
+
+</body>
+</html>
